@@ -1,16 +1,11 @@
-import {
-  View,
-  Text,
-  TextInput,
-  StyleSheet,
-  FlatList,
-  Pressable,
-} from "react-native";
-import { useState } from "react";
+import { FlatList, StyleSheet, Text, View } from "react-native";
 
 const arr = [
   { id: 1, name: "Arman" },
   { id: 2, name: "Nazil" },
+  { id: 3, name: "Atif" },
+  { idL4, name: "Aman" },
+  { id: 5, name: "Anim" },
 ];
 
 export default function Demo() {
@@ -26,9 +21,14 @@ export default function Demo() {
   );
 }
 
-const styles =StyleSheet.create({
-    container:{
-        flex:1,
-        
-    }
-})
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: "center",
+    backgroundColor: "white",
+  },
+  heading: {
+    textAlign: "center",
+    fontSize: 35,
+  },
+});
