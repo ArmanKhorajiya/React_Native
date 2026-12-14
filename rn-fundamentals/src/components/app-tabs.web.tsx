@@ -1,3 +1,5 @@
+import React from "react";
+
 import {
   TabList,
   TabListProps,
@@ -26,6 +28,9 @@ export default function AppTabs() {
           </TabTrigger>
           <TabTrigger name="flatlist" href="/flatlist" asChild>
             <TabButton>FlatList</TabButton>
+          </TabTrigger>
+          <TabTrigger name="practice" href="/practice" asChild>
+            <TabButton>Practice</TabButton>
           </TabTrigger>
         </CustomTabList>
       </TabList>

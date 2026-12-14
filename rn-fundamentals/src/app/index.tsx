@@ -7,6 +7,7 @@ import {
   FlatList,
 } from "react-native";
 import { useState } from "react";
+import React from "react";
 
 interface FormItem {
   name: string;
