@@ -1,6 +1,11 @@
-import { View, Text, FlatList } from "react-native";
+import { useState } from "react";
+import { Button, FlatList, Text, View } from "react-native";
 export default function App() {
   const arr = [1, 2, 3, 4];
+  const [count, setCount] = useState(0);
+  const onPress = () => {
+    setCount((prev) => prev + 1);
+  };
 
   return (
     <View
@@ -10,6 +15,7 @@ export default function App() {
         paddingTop: 50,
       }}
     >
+      <Button title="Click" onPress={onPress} />
       <Text
         style={{
           textAlign: "center",
