@@ -22,8 +22,9 @@ export default function App() {
           fontSize: 50,
         }}
       >
-        FlatList Example
+        FlatList
       </Text>
+      <Text>Example</Text>
       <FlatList
         data={arr}
         keyExtractor={(item) => item.toString()}
